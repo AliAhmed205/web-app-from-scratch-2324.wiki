@@ -1,10 +1,8 @@
 ## <img width="100%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/e3654584-5943-4141-b986-c6c768a7b218" alt="concept title">
+### Day 1 
 * [Concept & Sketches](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/concept-and-sketches)
+### Day 2 
 * [Cloning and Coding](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Cloning-and-Coding)
-* [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
-* [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
