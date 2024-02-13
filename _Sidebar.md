@@ -1,5 +1,5 @@
 ## <img width="100%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/e3654584-5943-4141-b986-c6c768a7b218" alt="concept title">
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
+* [Ideas & Concept](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/concept-and-sketches)
 * [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
 * [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
