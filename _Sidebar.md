@@ -10,8 +10,9 @@
 
 ### Day 4
 * [Simplified, Structured, Streamlined](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Simplified,-Structured,-Streamlined)
+
 ### Day 5
-*
+* [Enhancing-SVGs, Polishing CSS and JavaScript)](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Enhancing-SVGs,--Polishing-CSS-and-JavaScript)
 ### Day 6
 *
 ### Day 7
