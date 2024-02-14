@@ -13,6 +13,67 @@ In the updated HTML, I've made some important changes to make the code easier to
 ### Clearer Card Representation
 <p>Each card now consists of two parts: a front and a back. This simpler setup removes extra container elements, making it easier to see how the cards are structured and styled.</p>
 
+<details>
+
+```HTML
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Kaarten</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <main>
+        <section>
+            <article>
+                <figure class="front">
+                    <div></div>
+                </figure>
+                <figure class="back">
+                </figure>
+            </article>
+        </section>
+        <section>
+            <article>
+                <figure class="front">
+                    <div></div>
+                </figure>
+                <figure class="back">
+                </figure>
+            </article>
+        </section>
+        <section>
+            <article>
+                <figure class="front">
+                    <div></div>
+                </figure>
+                <figure class="back">
+                </figure>
+            </article>
+        </section>
+        <section>
+            <article>
+                <figure class="front">
+                    <div></div>
+                </figure>
+                <figure class="back">
+                </figure>
+            </article>
+        </section>
+    </main>
+
+    <script src="./index.js"></script>
+
+</body>
+
+</html>
+```
+</details>
 
 ## CSS 
 
@@ -24,216 +85,195 @@ In the updated HTML, I've made some important changes to make the code easier to
 
 <p>I've also revamped the layout structure using flexbox, which allows for more efficient alignment and spacing of elements. This ensures a consistent and visually appealing design across different screen sizes.</p>
 
-```CSS
-body,
-html {
-  height: 100%;
-  margin: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  background: radial-gradient(#e66465, #9198e5);
-}
-```
-
-<p>Another notable enhancement is the addition of transition effects to elements like card flipping. This provides a smoother and more engaging user interaction, making the application feel more dynamic and responsive.</p>
-
-```CSS
-section article {
-  width: 250px;
-  height: 400px;
-  perspective: 1200px;
-  position: relative;
-  margin-right: -30px;
-  transition: 0.2s;
-}
-```
-
-## Complete New CSS 
-
 <details>
 
 ```CSS
-@import url('https://fonts.googleapis.com/css2?family=Radley:ital@0;1&family=Rubik+Mono+One&display=swap');
-
 body,
 html {
-  height: 100%;
-  margin: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  background: radial-gradient(#e66465, #9198e5);}
-
-section {
-  display: flex;
-  margin-right: 5em;
-  justify-content: center;
-  /* margin-right: 6em; */
+    margin: 0;
+    padding: 0;
+    height: 100%;
 }
 
-section article {
-  width: 250px;
-  height: 400px;
-  perspective: 1200px;
-  position: relative;
-  margin-right: -30px;
-  transition: 0.2s;
-}
-
-section article>figure {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  transform-style: preserve-3d;
-  transition: transform 0.6s;
-  box-shadow: rgba(0, 0, 0, 0.165) 10px 10px 50px;
-  border-radius: 20px;
-}
-
-section article .voorkant,
-section article .achterkant {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  backface-visibility: hidden;
-}
-
-section article .voorkant {
-  background-color: #FBF4F4;
-  border-radius: 10px;
-  transform: rotateY(0deg);
-}
-
-section article .achterkant {
-  background-color: white;
-  transform: rotateY(180deg);
-  border-radius: 10px;
+body {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    background: radial-gradient(#e66465, #9198e5);
 }
 
 
-section article.flipped>figure {
-  transform: rotateY(180deg);
-}
+
+@media screen and (min-width: 400px) {
+    main {
+        display: grid;
+        margin: 3em 0 3em 0;
+        gap: 20px;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    section {
+        width: 300px;
+        height: 450px;
+        position: relative;
+        perspective: 1000px;
+        transition: 0.5s;
+    }
+
+    section:first-of-type {
+        width: 300px;
+        height: 450px;
+        position: relative;
+        perspective: 1000px;
+        transition: 0.5s;
+    }
+    
+    section article .front div {
+        color: white;
+        font-size: 24px;
+        width: 240px;
+        height: 380px;
+        border: solid goldenrod 3px;
+    }
+    
+    section article .back div {
+        color: black;
+        font-size: 24px;
+        width: 240px;
+        height: 380px;
+    }
+    
+    article {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        transition: transform 0.5s;
+        transform-style: preserve-3d;
+    }
+    
+    article.flip {
+        transform: rotateY(180deg);
+    }
+    
+    figure {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        position: absolute;
+        backface-visibility: hidden;
+    }
+    
+    .front {
+        background: radial-gradient(#191919, #000000);
+        z-index: 2;
+        border-radius: 10px;
+    }
+    
+    .back {
+        background-color: white;
+        transform: rotateY(180deg);
+        z-index: 1;
+        /* Zorg ervoor dat de achterkant onder de voorkant wordt weergegeven */
+        border-radius: 10px;
+    
+    }
+    
+    figure,
+    div {
+        backface-visibility: hidden;
+    }
+    
+    }
+
+        /* Desktop-view */ 
 
 
-section article .kaart-inhoud {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-
-section article.dimmed {
-  filter: brightness(0.9);
-  transition: 0.2s;
-}
-
-section article:first-of-type {
-  transform: rotate(-30deg);
-  transition: 0.2s ease;
-  top: 100px;
-}
-
-section article:nth-of-type(2) {
-  transform: rotate(-15deg);
-  transition: 0.2s ease;
-  bottom: 0px;
-
-}
-
-section article:nth-of-type(3) {
-  transform: rotate(-0deg);
-  transition: 0.2s ease;
-  bottom: 40px;
-
-}
-
-section article:nth-of-type(4) {
-  transform: rotate(15deg);
-  transition: 0.2s ease;
-  bottom: 30px;
-
-}
-
-section article:nth-of-type(5) {
-  transform: rotate(30deg);
-  transition: 0.2s ease;
-  top: 50px;
-}
-
-
-section article.flipped {
-  z-index: 2;
-  transform: rotate(0deg);
-  top: 1.3rem;
-}
-
-h2 {
-  position: absolute;
-  color: rgb(20, 20, 27);
-  text-align: left;
-  margin-left: 1rem;
-  z-index: 1;
-  background-color: #FBF4F4;
-  padding: 0.15rem;
-}
-
-
-.kaart-1 div:nth-of-type(2) .avatarIcon:first-of-type {
-  margin-top: 2.5rem;
-  width: 100px;
-}
-
-.kaart-1 div:nth-of-type(2) {
-  position: absolute;
-  width: 195px;
-  height: 340px;
-  left: 1.5rem;
-  margin-top: 2rem;
-  background-color: transparent;
-  border: solid #B0834D 2px;
-  background-color: #FBF4F4;
-  top: 0;
-
-}
-
-
-.kaart-1 img:nth-of-type(2){
-  transform: rotate(180deg);
-  width: 100px;
-}
-
-.kaart-1 .achterkant img {
-  width: 5rem;
-  margin: 1.5rem 0 0 0;
-}
-
-.firstName {
-  font-size: 2rem;
-  text-transform: uppercase;
-  font-family: 'Radley', serif;
-  width: 100%;
-  background-color: #9F0000;
-  padding: 0.5rem 0;
-  margin: 1rem 0;
-  color: white;
-  letter-spacing: 0.5rem;
-}
-
-.title {
-  font-family: 'Rubik Mono One', monospace;
-  font-size: 1.3rem;
-  width: 50%;
-  line-height: 1.2rem;
-  margin: 0 auto;
-}
-
-.bioText {
-  color: black;
-}
+    @media screen and (min-width: 1000px) {
+        main {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        section {
+            width: 280px;
+            height: 450px;
+            position: relative;
+            perspective: 1000px;
+            transition: 0.5s;
+        }
+        
+        section article .front div {
+            color: white;
+            font-size: 24px;
+            width: 200px;
+            height: 380px;
+            border: solid goldenrod 3px;
+        }
+        
+        section article .back div {
+            color: black;
+            font-size: 24px;
+            width: 240px;
+            height: 380px;
+        }
+        
+        section:hover {
+            transform: translateY(-30px);
+            transition: 0.5s;
+        }
+        
+        article {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            transition: transform 0.5s;
+            transform-style: preserve-3d;
+        }
+        
+        article.flip {
+            transform: rotateY(180deg);
+        }
+        
+        figure {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: absolute;
+            backface-visibility: hidden;
+        }
+        
+        .front {
+            background: radial-gradient(#191919, #000000);
+            z-index: 2;
+            border-radius: 10px;
+        }
+        
+        .back {
+            background-color: white;
+            transform: rotateY(180deg);
+            z-index: 1;
+            /* Zorg ervoor dat de achterkant onder de voorkant wordt weergegeven */
+            border-radius: 10px;
+        
+        }
+        
+        figure,
+        div {
+            backface-visibility: hidden;
+        }
+        
+        }
 ```
 </details>
 
@@ -242,10 +282,24 @@ h2 {
 
 ## JavaScript 
 
-<p>A significant improvement lies in how I handle card flipping, making it more user-friendly and seamless. Additionally,I streamlined the process of fetching and updating data from external sources, simplifying my codebase and making it easier to maintain. Overall, these enhancements mark a substantial step forward, paving the way for a more polished user experience and smoother development journey ahead.</p>
+<p>In revising my JavaScript code, I decided a fresh start, primarily because I found myself losing track of the logic and struggling to understand it. My teacher also advised me to ditch my current logic since it became very fragile if it were to crash by an error. Here's how I approached the rewrite:
 
+### Simplified Flipping Logic
 
-### new 
+Initially, the logic for flipping cards felt convoluted and hard to follow. To address this, I simplified the process by directly toggling the 'flip' class on each card. This straightforward approach ensures that only one card flips at a time, making the behavior clearer and easier to grasp.
+
+### Clearer Event Handling
+
+Rather than scattering event listeners throughout the code, I put them into a single listener attached to all articles. Now, clicking any card triggers the flipping action, which makes the code more organized and easier to manage. This centralized approach enhances readability and simplifies tracking interactions.
+
+### Streamlined Code
+
+By incorporating the flipping logic and event handling, I streamlined the code and eliminated redundancy. This streamline not only enhances clarity but also reduces the risk of errors, providing better control over the application's behavior.
+In essence, these changes represent a fresh perspective on handling card flipping, helping me regain clarity and confidence in the logic of my project.<p>
+
+## JavaScript 
+
+<details>
 ```JS
 document.querySelectorAll('article').forEach(item => {
     item.addEventListener('click', () => {
@@ -259,69 +313,5 @@ document.querySelectorAll('article').forEach(item => {
       }
     })
   })
-```
-
-## Entire JavaScript 
-
-<details>
-
-```JS
-const container = document.querySelector('.container')
-const titleCard = document.querySelector('.title')
-const firstnameElement = document.querySelector('.firstName'); 
-const age = document.querySelector('.ageNumber')
-const bioTextEl = document.querySelector('.bioText')
-const githubJsonUrl = 'https://raw.githubusercontent.com/AliAhmed205/web-app-from-scratch-2324/main/docs/scripts/about.json'
-let isKaartFlipped = false
-
-async function haalJSONop() {
-    try {
-        const reactie = await fetch(githubJsonUrl)
-        const data = await reactie.json()
-        titleCard.textContent = data['kaart-1'].title
-        firstnameElement.textContent = data['kaart-1'].firstname
-        age.textContent = data['kaart-1'].age
-        bioTextEl.textContent = data['kaart-1'].bio
-        const avatarImgs = document.querySelectorAll('.avatarIcon')
-        avatarImgs.forEach(img => {
-            img.src = data['kaart-1'].avatar
-            img.alt = "Pharaoh Avatar"
-        })
-        console.log(data)
-    } catch (error) {
-        console.error('Er is een fout opgetreden bij het ophalen en verwerken van de JSON:', error)
-    }
-}
-
-
-haalJSONop()
-
-container.addEventListener('click', function(event) {
-    const clickedCard = event.target.closest('article')
-    const flippedCard = document.querySelector('.container article.flipped')
-    
-    if (flippedCard && clickedCard !== flippedCard) {
-        flippedCard.classList.remove('flipped')
-        isKaartFlipped = false
-    }
-
-    if (clickedCard && !clickedCard.classList.contains('flipped')) {
-        clickedCard.classList.toggle('flipped')
-        isKaartFlipped = true
-    }
-})
-
-document.addEventListener('click', function(event) {
-    if (isKaartFlipped) {
-        const clickedElement = event.target
-        const clickedCard = clickedElement.closest('.container article')
-
-        if (!clickedCard || !clickedElement.closest('.container')) {
-            const flippedCard = document.querySelector('.container article.flipped')
-            flippedCard.classList.remove('flipped')
-            isKaartFlipped = false
-        }
-    }
-})
 ```
 </details>
