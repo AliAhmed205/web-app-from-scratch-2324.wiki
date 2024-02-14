@@ -4,23 +4,23 @@
 ### Day 2 
 * [Cloning and Coding](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Cloning-and-Coding)
 
-## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
-* [Local Dev Environment](https://github.com/cmda-bt/pt-course-21-22/wiki/local)
-* [Linters and Standards](https://github.com/cmda-bt/pt-course-21-22/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
+### Day 3
+*
+### Day 4
+*
+### Day 5
+*
+### Day 6
+*
+### Day 7
+* 
 
-## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-21-22/wiki/templating)
-* [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
-* [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
+### Day 8
 
-## Client-side
-* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
-* [API's research](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
-* [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
+* Changing .JSON attributes 
 
-## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
+### Day 9 
+* Active state
+
+### Day 10 
+* Rewriting + finishing touches! 
