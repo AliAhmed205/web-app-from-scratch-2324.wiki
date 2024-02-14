@@ -396,20 +396,26 @@ container.addEventListener('mouseout', function(event) {
 
 The JavaScript (JS) code undergoes significant improvements aimed at enhancing functionality, readability, and maintainability.
 
-## etching and Displaying JSON Data
+### Fetching and Displaying JSON Data
 
 In both the old and new versions of the script, there's an asynchronous function `haalJSONop()` responsible for fetching JSON data from a specified URL and populating the webpage with the retrieved information. The code utilizes the `fetch()` API to make a GET request to the provided `githubJsonUrl`. Upon receiving a response, the data is parsed using `json()` method, and then specific elements on the webpage are updated with the retrieved information.
 
 In the old version, elements like `fullNameElement`, `firstnameElement`, and `age` are targeted for populating with the corresponding data fields from the JSON response. In contrast, in the new version, `titleCard`, `firstnameElement`, and `age` are used. This renaming suggests a more coherent naming convention, potentially making the code easier to understand and maintain.
 
-## Card Interaction
+### Card Interaction
 
 Both versions of the script handle card interaction functionalities such as flipping cards on click, removing flip when clicking outside the container, and adding hover effects to cards. The `container` element is selected, and event listeners are attached to it to capture user interactions.
 
 The new version introduces a boolean variable `isKaartFlipped`, which tracks whether a card is currently flipped. This variable enhances code readability and simplifies logic when handling card flip actions.
 
-## Improved Event Handling
+### Improved Event Handling
 
 The new version refines event handling by utilizing event delegation more effectively. Event listeners are attached to the `container` element rather than individual card elements, allowing for better performance, especially in scenarios with a large number of cards.
 
-Additionally, the new version enhances readability by utilizing `event.target.closest()` to find the closest ancestor matching a specified selector. This approach ensures that the correct card element is targeted regardless of where within the card the user clicks.
+<b>Additionally, the new version enhances readability by utilizing `event.target.closest()` to find the closest ancestor matching a specified selector. This approach ensures that the correct card element is targeted regardless of where within the card the user clicks.</b>
+
+## Some online recourses 
+
+<p>I decided to watch this video, to get a better understanding of how a flipping card system would function in HTML/CSS. I did not plan on taking over his code per say, but it was rather for insights and reflection.</p>
+
+https://www.youtube.com/watch?v=NCLdf661ILE&t=568s&ab_channel=CodingWithRuss
