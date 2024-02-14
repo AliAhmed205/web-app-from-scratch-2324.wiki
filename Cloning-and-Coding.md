@@ -1,9 +1,9 @@
 # <img width="40%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/b13b58cd-8442-435f-adb3-ea964efe1c15" alt="Day 2">
 
 
-<p>As the new day began, I transitioned from finalizing my Figma prototype to diving into Visual Studio Code for the next phase of development. Choosing for this code editor was a natural choice, given my recent familiarity with its features and functionalities. Its extensive array of helpful add-ons further streamlines the coding process, offering convenience and efficiency.
+<p>As the new day started, I moved from finishing up my design in Figma to getting into Visual Studio Code for the next part of the development process. I picked this code editor because I've been using it a lot lately and I'm comfortable with its features. Plus, it has a lot of handy add-ons that make coding easier and faster.
 
-For this project, I committed to utilizing vanilla HTML, CSS, and JavaScript, adhering closely to the project requirements. The rubric outlines a clear set of expectations for students, including but not limited to:</p>
+For this project, I decided to stick to basic HTML, CSS, and JavaScript, following the project requirements closely. The guidelines lay out what's expected from students, including things like:</p>
 
 
 ## 🃏 Terms and Conditions 🃏
@@ -46,12 +46,12 @@ For this project, I committed to utilizing vanilla HTML, CSS, and JavaScript, ad
 <br>
 <img width="80%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/d2695360-c75c-47be-b38c-ff98a9dae74f" alt="">
 
-<p>After reviewing the requirements, I navigated to the main repository. Finding all the documents in order, I simply forked it to create my own new repository. Next, I set up a new directory on my local computer where I would clone the HTTPS repository, linking it to my Visual Studio Code for further development.</p> 
+<p>After going through the requirements, I went to the main repository. Everything seemed to be in order, so I just forked it to make my own new repository. Then, I created a new folder on my computer where I would clone the HTTPS repository, connecting it to Visual Studio Code for more work.</p> 
 
 <pre><code>git clone https://github.com/cmda-minor-web/web-app-from-scratch-2324.git</code></pre>
 
 <p>
-Completing these steps transferred the folders from the main repository to my documents. With this setup, I can now edit and push every code change to GitHub, providing updates accompanied by descriptive messages to establish a visual timeline of my daily progress. While it's likely that these changes are recorded in my changelog file, unfortunately, this wasn't the case for some reason. Nevertheless, my commits serve as an effective log of my progress.</p>
+Following these steps moved the folders from the main repository to my documents. Now, I can edit and push any code changes to GitHub, updating with clear messages to create a timeline of my daily progress. Although these changes should ideally be recorded in my changelog file, for some reason, this wasn't happening. However, my commits still serve as a good log of my progress.</p>
 <img width="330" alt="file-structure" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/2248904e-cb42-4d40-8973-3b31d92679b7">
 
 ## 🃏 First HTML version 🃏
@@ -127,12 +127,15 @@ Completing these steps transferred the folders from the main repository to my do
 ```
 </details> 
 
-<p>My first HTML structure outlines a webpage layout aimed at presenting information about individuals through a series of cards. Standard metadata such as character encoding and viewport settings are specified. Additionally, references to external resources like CSS stylesheets and JavaScript files are included.Within the `body` section, the main content of the webpage is organized. This includes a header, main content area, and footer. The header typically contains navigation or branding elements.
+<p>The initial HTML structure I created outlines a webpage layout designed to showcase information about individuals using a series of cards. It includes standard metadata like character encoding and viewport settings. Moreover, it includes references to external resources such as CSS stylesheets and JavaScript files.
 
-The main content area, enclosed within the `<main>` element, features a `<section>` with the class "container" to organize the individual cards. Each card is represented by an `<article>` element, containing both a front and back side within a `<figure>`.
-The front side of the card, labeled `<div class="voorkant">`,  displays an image and my name. The back side, labeled `<div class="achterkant">`, contains additional details about the me. Elements such as `<img>` and `<p>` are used to display images and text, respectively, providing information such as name, age, and bio.The `<footer>` section at the bottom of the webpage typically contains copyright information or additional links.
+In the <body> section, the main content of the webpage is structured. This consists of a header, main content area, and footer. The header usually contains navigation links or branding elements.
 
- Additionally, a `<script>` element at the end of the `<body>` references an external JavaScript file, which likely adds interactivity to the webpage, such as enabling card flipping or other dynamic behaviors.</p>
+The main content area, wrapped within the <main> element, contains a <section> with the class "container" to organize the individual cards. Each card is represented by an <article> element, containing both a front and back side within a <figure>. The front side of the card, labeled <div class="voorkant">, displays an image and my name. The back side, labeled <div class="achterkant">, contains additional details about me. Elements like <img> and <p> are used to display images and text, providing information like name, age, and bio.
+
+The <footer> section at the bottom typically includes copyright information or additional links.
+
+Additionally, a <script> element at the end of the <body> references an external JavaScript file, likely adding interactivity to the webpage, such as enabling card flipping or other dynamic behaviors.</p>
 
 ## 🃏 CSS 🃏
 <p><b>You can press the dropdown icon for the full code</b></p>
@@ -272,7 +275,12 @@ html {
 </details>
 
 <p>
-It begins by styling the body and HTML elements to occupy the entire viewport with a radial gradient background, centered content, and flexbox alignment. The section containing the cards is configured to flexibly display its children while maintaining appropriate spacing. Each article representing a card is styled with fixed dimensions, perspective effects, and smooth transitions to enable realistic animations. Front and back sides of the cards are positioned absolutely and styled for a 3D flipping effect, ensuring a dynamic user experience. Specific card styles, including rotation angles and positioning, are applied to create a visually appealing arrangement. Additionally, text elements within the cards are styled for readability and aesthetic consistency, incorporating various font families, sizes, colors, and alignments. Overall, the stylesheet emphasizes creating an attractive and interactive layout with detailed attention to individual card elements.</p>
+
+The stylesheet starts by setting the body and HTML elements to fill the entire viewport with a radial gradient background, centered content, and using flexbox for alignment. The section containing the cards is set up to flexibly display its children while maintaining proper spacing. 
+
+Each card, represented by an article element, is styled with fixed dimensions, perspective effects, and smooth transitions to enable realistic animations. The front and back sides of the cards are positioned absolutely and styled to create a 3D flipping effect, ensuring an engaging user experience. Specific styles for the cards, like rotation angles and positioning, are applied to create an appealing arrangement.
+
+Text elements within the cards are styled to be readable and aesthetically consistent, using various font families, sizes, colors, and alignments. Overall, the stylesheet focuses on creating an attractive and interactive layout, paying close attention to the details of each card element.</p>
 
 ## 🃏 Javascript 🃏
 <p><b>You can press the dropdown icon for the full code</b></p>
@@ -356,14 +364,14 @@ container.addEventListener('mouseout', function(event) {
 ```
 </details> 
 
-<p>In my JavaScript code, I've defined a container element and fetched some JSON data from a specified URL using an asynchronous function. I've set up event listeners to handle clicks and mouse movements on certain elements within the container. When a click event occurs, I toggle the 'flipped' class on the clicked card element, ensuring only one card is flipped at a time. Additionally, I've implemented functionality to flip cards back when clicking outside the container. For mouseover and mouseout events, I add or remove classes to dim or highlight other cards within the container, respectively. Overall, my code enables interactive card flipping and styling based on user actions within the specified container.</p>
+<p>In my JavaScript code, I've created a container element and used an asynchronous function to fetch JSON data from a specific URL. I've also set up event listeners to handle clicks and mouse movements on certain elements within the container.When a user clicks on a card, I toggle the 'flipped' class on that card element, ensuring that only one card is flipped at a time. Additionally, I've implemented functionality to flip cards back when clicking outside the container. For mouseover and mouseout events, I add or remove classes to dim or highlight other cards within the container, respectively. Overall, my code enables interactive card flipping and styling based on user actions within the specified container.</p>
 
 ## 🃏 The Pros and Cons 🃏 
-<p>While the HTML structure sets a good foundation for showing content with cards, it has some downsides. These include possible complexity, issues with accessibility, performance challenges, browser compatibility limits, responsiveness problems, and difficulties with maintenance. It's important to handle these issues well to make sure users have a smooth experience and to make managing the project easier.
+<p>The HTML structure is good for showing content with cards, but it has some problems. These include being too complex, not working well for people with disabilities, causing the webpage to run slowly, not working well on all web browsers, not adjusting well to different screen sizes, and being hard to maintain. It's important to fix these issues to make sure people can use the webpage easily and to make it easier to manage the project.
 
-The JavaScript code has a few issues that could make it harder to work with and affect how well it performs. Firstly, it uses global variables, which might cause problems if the code gets more complex. Another concern is how it handles clicks on elements, which might slow down the webpage if there are lots of them. Plus, it doesn't do a great job of managing how it interacts with the webpage's content, which could also make things slower. Additionally, the way it accesses specific data might make it tricky to change things later on. It also lacks helpful comments or explanations, which would make it easier for others to understand and edit the code. Lastly, it doesn't do a good job of keeping track of errors that might happen, making it harder to fix problems that users might encounter. Fixing these issues would make the code easier to use, understand, and maintain.
+The JavaScript code also has some problems that could make it hard to use and slow down the webpage. First, it uses global variables, which can cause issues as the code gets more complicated. Also, the way it handles clicks on elements could make the webpage slow, especially if there are lots of elements. Plus, it doesn't manage how it interacts with the webpage's content very well, which could also make it slow. It might also be hard to change things later because of how it accesses specific data. Additionally, it doesn't have helpful comments or explanations, which would make it easier for other people to understand and change the code. Lastly, it doesn't track errors very well, which could make it hard to fix problems that users might have. Fixing these problems would make the code easier to use and understand.
 
-The CSS effectively styles the webpage and adds visual appeal, it also presents certain challenges. These may include complexities in managing the styling. Giving both the HTML and Body a background-color was quite a rookie mistake considering that it creates a border between the backgrounds. Addressing these challenges is essential to ensure a cohesive and accessible design while optimizing performance and compatibility across different platforms.</p>
+The CSS does a good job of styling the webpage and making it look nice, but it has its own challenges. These might include being hard to manage and causing issues, like setting background colors for both the HTML and Body elements, which could create a visible line between backgrounds. It's important to address these challenges to make sure the webpage looks good and works well for everyone.</p>
 
 ### After examining my code during a session with one of my teachers, one of them offered the following feedback:
 
