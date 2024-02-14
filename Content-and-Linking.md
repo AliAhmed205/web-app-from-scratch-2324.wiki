@@ -1,10 +1,100 @@
-# <img width="30%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/8fd64154-5961-4567-8b81-e7aaca7b4b70" alt="">
+# <img width="35%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/8fd64154-5961-4567-8b81-e7aaca7b4b70" alt="">
 ## Overal
 <p>Today I made several commits, focusing on improving its web interface and functionality. I added JavaScript SVG icons to JSON and fixed bugs related to LinkedIn SVG in JSON. Additionally, I edited HTML and CSS SVG elements, debugged CSS, and addressed typos in JavaScript. I 
 optimized the HTML/CSS structure and added new content to JSON, including memoji avatars. I ensured proper linking of CSS and made various updates such as renaming files, optimizing images, and refining card animations in CSS. Overall, my work involved a combination of JavaScript, JSON, HTML, CSS, and image optimization to enhance the project's user interface and functionality.</p>
 
 
 ## </> HTML
+
+<detail>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deck of Devs | Ali Ahmed</title>
+    <link rel="stylesheet" href="./styles/index.css">
+</head>
+<body>
+    <header>
+    </header>
+    <main>
+
+        <section class="container">
+
+
+         <!-- Eerste Kaart -->
+
+            <article class="kaart kaart-1">
+                <figure>
+                    <div class="voorkant">
+                    </div>
+                    <div>
+                        <img class="avatarIcon" src="" alt="Pharaoh Avatar">
+                        <p class="firstName"></p>
+                        <img class="avatarIcon" src="" alt="Pharaoh Avatar">
+                    </div>
+                    <h2 class="ageNumber"></h2>
+                    <div class="achterkant">
+                        <img class="avatarIcon" src="" alt="Pharaoh Avatar">
+                        <h1 class="title"></h1>
+                        <p class="bioText"></p>
+                    </div>
+                </figure>
+            </article>
+
+
+         <!-- Tweede Kaart -->
+
+            <article class="kaart kaart-2">
+                <figure>
+                    <div class="voorkant">
+                        <p>Voorkant van de kaart 2</p>
+                    </div>
+                    <div class="achterkant">
+                        <p>Achterkant van de kaart 2</p>
+                    </div>
+                </figure>
+            </article>
+            <article class="kaart kaart-3">
+                <figure>
+                    <div class="voorkant">
+                        <p>Voorkant van de kaart 3</p>
+                    </div>
+                    <div class="achterkant">
+                        <p>Achterkant van de kaart 3</p>
+                    </div>
+                </figure>
+            </article>
+            <article class="kaart kaart-4">
+                <figure>
+                    <div class="voorkant">
+                        <p>Voorkant van de kaart 4</p>
+                    </div>
+                    <div class="achterkant">
+                        <p>Achterkant van de kaart 4</p>
+                    </div>
+                </figure>
+            </article>
+            <article class="kaart kaart-5">
+                <figure>
+                    <div class="voorkant">
+                        <p>Voorkant van de kaart 5</p>
+                    </div>
+                    <div class="achterkant">
+                        <p>Achterkant van de kaart 5</p>
+                    </div>
+                </figure>
+            </article>
+        </section>
+    </main>
+    <footer>
+    </footer>
+    <script src="./scripts/index.js"></script>
+</body>
+</html>
+</detail>
 
 ### Changed Title:
 <p>I updated the title of the page to "Responsive Kaarten," reflecting the specific purpose of the content.</p>
