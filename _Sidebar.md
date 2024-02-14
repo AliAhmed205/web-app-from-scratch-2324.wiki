@@ -9,7 +9,7 @@
 )
 
 ### Day 4
-*
+* [Simplified, Structured, Streamlined](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Simplified,-Structured,-Streamlined)
 ### Day 5
 *
 ### Day 6
