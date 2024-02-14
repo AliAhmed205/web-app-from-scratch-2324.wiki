@@ -8,7 +8,7 @@ optimized the HTML/CSS structure and added new content to JSON, including memoji
 
 ## </> HTML
 
-<detail>
+<details>
 
 ```HTML
 <!DOCTYPE html>
@@ -99,7 +99,7 @@ optimized the HTML/CSS structure and added new content to JSON, including memoji
 </body>
 </html>
 ```
-</detail>
+</details>
 
 
 ### Consolidated CSS Link:
