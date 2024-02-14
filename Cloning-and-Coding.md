@@ -1,4 +1,4 @@
-# <img width="30%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/b13b58cd-8442-435f-adb3-ea964efe1c15" alt="Day 2">
+# <img width="40%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/b13b58cd-8442-435f-adb3-ea964efe1c15" alt="Day 2">
 
 
 <p>As the new day began, I transitioned from finalizing my Figma prototype to diving into Visual Studio Code for the next phase of development. Choosing for this code editor was a natural choice, given my recent familiarity with its features and functionalities. Its extensive array of helpful add-ons further streamlines the coding process, offering convenience and efficiency.
@@ -150,7 +150,7 @@ Completing these steps transferred the folders from the main repository to my do
 </html>
 ```
 
-<p>This HTML structure outlines a webpage layout aimed at presenting information about individuals through a series of cards. Standard metadata such as character encoding and viewport settings are specified. Additionally, references to external resources like CSS stylesheets and JavaScript files are included.Within the `body` section, the main content of the webpage is organized. This includes a header, main content area, and footer. The header typically contains navigation or branding elements.
+<p>My first HTML structure outlines a webpage layout aimed at presenting information about individuals through a series of cards. Standard metadata such as character encoding and viewport settings are specified. Additionally, references to external resources like CSS stylesheets and JavaScript files are included.Within the `body` section, the main content of the webpage is organized. This includes a header, main content area, and footer. The header typically contains navigation or branding elements.
 
 The main content area, enclosed within the `<main>` element, features a `<section>` with the class "container" to organize the individual cards. Each card is represented by an `<article>` element, containing both a front and back side within a `<figure>`.
 The front side of the card, labeled `<div class="voorkant">`,  displays an image and my name. The back side, labeled `<div class="achterkant">`, contains additional details about the me. Elements such as `<img>` and `<p>` are used to display images and text, respectively, providing information such as name, age, and bio.The `<footer>` section at the bottom of the webpage typically contains copyright information or additional links.
@@ -412,9 +412,22 @@ A global click event listener is implemented to detect clicks outside of the con
 ## 🃏 The Pros and Cons 🃏 
 <p>While the HTML structure sets a good foundation for showing content with cards, it has some downsides. These include possible complexity, issues with accessibility, performance challenges, browser compatibility limits, responsiveness problems, and difficulties with maintenance. It's important to handle these issues well to make sure users have a smooth experience and to make managing the project easier.
 
-The JavaScript code has a few issues that could make it harder to work with and affect how well it performs. Firstly, it uses global variables, which might cause problems if the code gets more complex. Also, while it handles some errors, it doesn't handle all possible problems that could come up when dealing with data or updating elements. Another concern is how it handles clicks on elements, which might slow down the webpage if there are lots of them. Plus, it doesn't do a great job of managing how it interacts with the webpage's content, which could also make things slower. Additionally, the way it accesses specific data might make it tricky to change things later on. It also lacks helpful comments or explanations, which would make it easier for others to understand and edit the code. Lastly, it doesn't do a good job of keeping track of errors that might happen, making it harder to fix problems that users might encounter. Fixing these issues would make the code easier to use, understand, and maintain.
+The JavaScript code has a few issues that could make it harder to work with and affect how well it performs. Firstly, it uses global variables, which might cause problems if the code gets more complex. Another concern is how it handles clicks on elements, which might slow down the webpage if there are lots of them. Plus, it doesn't do a great job of managing how it interacts with the webpage's content, which could also make things slower. Additionally, the way it accesses specific data might make it tricky to change things later on. It also lacks helpful comments or explanations, which would make it easier for others to understand and edit the code. Lastly, it doesn't do a good job of keeping track of errors that might happen, making it harder to fix problems that users might encounter. Fixing these issues would make the code easier to use, understand, and maintain.
 
 The CSS effectively styles the webpage and adds visual appeal, it also presents certain challenges. These may include complexities in managing the styling. Giving both the HTML and Body a background-color was quite a rookie mistake considering that it creates a border between the backgrounds. Addressing these challenges is essential to ensure a cohesive and accessible design while optimizing performance and compatibility across different platforms.</p>
+
+### After reviewing my code at one my teacher's, one of them said the following:
+
+<pre><code>"So far so good, but I should work on my CSS and order it. It's kinda all over the place. As for JS, try using separate functions.</code></pre>
+
+## 🃏 Updating my codes 🃏
+
+### Taking my teacher's feedback in consideration, I decided to bring changes to my three files.</p>
+
+
+
+<img src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/4b0a0bf2-8387-443f-96dd-a4ec926479bb" alt="">
+
 
 
 
