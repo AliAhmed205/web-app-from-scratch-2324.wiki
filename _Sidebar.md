@@ -5,7 +5,7 @@
 * [Cloning and Coding](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Cloning-and-Coding)
 
 ### Day 3
-* [Content and Linking]
+* [Content and Linking](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Content-and-Linking)
 
 ### Day 4
 *
