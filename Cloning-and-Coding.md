@@ -54,7 +54,10 @@ For this project, I committed to utilizing vanilla HTML, CSS, and JavaScript, ad
 Completing these steps transferred the folders from the main repository to my documents. With this setup, I can now edit and push every code change to GitHub, providing updates accompanied by descriptive messages to establish a visual timeline of my daily progress. While it's likely that these changes are recorded in my changelog file, unfortunately, this wasn't the case for some reason. Nevertheless, my commits serve as an effective log of my progress.</p>
 <img width="330" alt="file-structure" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/2248904e-cb42-4d40-8973-3b31d92679b7">
 
-### 🃏 First HTML version 🃏
+## 🃏 First HTML version 🃏
+<p><b>You can press the dropdown icon for the full code</b></p>
+<details>
+
 ```HTML
 <head>
     <meta charset="UTF-8">
@@ -149,6 +152,7 @@ Completing these steps transferred the folders from the main repository to my do
 
 </html>
 ```
+</details> 
 
 <p>My first HTML structure outlines a webpage layout aimed at presenting information about individuals through a series of cards. Standard metadata such as character encoding and viewport settings are specified. Additionally, references to external resources like CSS stylesheets and JavaScript files are included.Within the `body` section, the main content of the webpage is organized. This includes a header, main content area, and footer. The header typically contains navigation or branding elements.
 
@@ -157,7 +161,10 @@ The front side of the card, labeled `<div class="voorkant">`,  displays an image
 
  Additionally, a `<script>` element at the end of the `<body>` references an external JavaScript file, which likely adds interactivity to the webpage, such as enabling card flipping or other dynamic behaviors.</p>
 
-### 🃏 CSS 🃏
+## 🃏 CSS 🃏
+<p><b>You can press the dropdown icon for the full code</b></p>
+
+<details>
 
 ```CSS
 @import url('https://fonts.googleapis.com/css2?family=Radley:ital@0;1&family=Rubik+Mono+One&display=swap');
@@ -341,8 +348,15 @@ h2 {
 }
 ```
 
+</details>
+
 <p>
 It begins by styling the body and HTML elements to occupy the entire viewport with a radial gradient background, centered content, and flexbox alignment. The section containing the cards is configured to flexibly display its children while maintaining appropriate spacing. Each article representing a card is styled with fixed dimensions, perspective effects, and smooth transitions to enable realistic animations. Front and back sides of the cards are positioned absolutely and styled for a 3D flipping effect, ensuring a dynamic user experience. Specific card styles, including rotation angles and positioning, are applied to create a visually appealing arrangement. Additionally, text elements within the cards are styled for readability and aesthetic consistency, incorporating various font families, sizes, colors, and alignments. Overall, the stylesheet emphasizes creating an attractive and interactive layout with detailed attention to individual card elements.</p>
+
+## 🃏 Javascript 🃏
+<p><b>You can press the dropdown icon for the full code</b></p>
+
+<details> 
 
 ```Javascript
 const container = document.querySelector('.container')
@@ -403,6 +417,8 @@ document.addEventListener('click', function(event) {
     }
 })
 ```
+</details> 
+
 <p>An asynchronous function, haalJSONop(), fetches JSON data from a specified URL and populates the selected elements with relevant information retrieved from the JSON object.
 
 Event listeners are utilized to detect user interactions. The container listens for clicks, enabling the flipping of individual cards when clicked. When a card is flipped, its state is tracked using a boolean variable (isKaartFlipped). If another card is clicked while one is already flipped, the previously flipped card is reverted to its original state.
@@ -422,8 +438,7 @@ The CSS effectively styles the webpage and adds visual appeal, it also presents 
 
 ## 🃏 Updating my codes 🃏
 
-### Taking my teacher's feedback in consideration, I decided to bring changes to my three files.</p>
-
+### Taking my teacher's feedback in consideration, I decided to bring changes to my three files.
 
 
 <img src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/4b0a0bf2-8387-443f-96dd-a4ec926479bb" alt="">
