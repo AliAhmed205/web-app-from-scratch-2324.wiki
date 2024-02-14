@@ -5,7 +5,8 @@
 * [Cloning and Coding](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Cloning-and-Coding)
 
 ### Day 3
-* [Content and Linking](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Content-and-Linking)
+* [Interactive Card Enhancement](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Interactive-Card-Enhancement
+)
 
 ### Day 4
 *
