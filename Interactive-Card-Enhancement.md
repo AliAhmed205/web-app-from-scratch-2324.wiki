@@ -8,6 +8,9 @@
 
 <p>Furthermore, the new version introduces an additional img element with the class avatarIcon within the content section of each card, suggesting the inclusion of avatar images for each card, which was not present in the old version. This addition enhances the visual representation of each card and potentially improves user engagement and comprehension.</p>
 
+<img width="50%" alt="Scherm­afbeelding 2024-02-14 om 23 35 31" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/1bd24bfd-aa86-4715-b47c-c2ab31e2cf7f">
+
+
 <details>
 
 ```HTML
