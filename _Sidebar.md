@@ -25,4 +25,4 @@
 * Active state
 
 ### Day 10 
-* Rewriting + finishing touches! 
+* [Rewriting + finishing touches!]()
