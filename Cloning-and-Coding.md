@@ -59,6 +59,8 @@ Completing these steps transferred the folders from the main repository to my do
 <details>
 
 ```HTML
+!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -66,90 +68,61 @@ Completing these steps transferred the folders from the main repository to my do
     <title>Deck of Devs | Ali Ahmed</title>
     <link rel="stylesheet" href="./styles/index.css">
 </head>
-
 <body>
-    <header>
-    </header>
-    <main>
-
-        <section class="container">
-
-
-         <!-- Eerste Kaart -->
-
-            <article class="kaart kaart-1">
-                <figure>
-                    <div class="voorkant">
-                    </div>
-                    <div>
-                        <img class="avatarIcon" src="" alt="Pharaoh Avatar">
-                        <p class="firstName"></p>
-                        <img class="avatarIcon" src="" alt="Pharaoh Avatar">
-                    </div>
-                    <h2 class="ageNumber"></h2>
-                    <div class="achterkant">
-                        <img class="avatarIcon" src="" alt="Pharaoh Avatar">
-                        <h1 class="title"></h1>
-                        <p class="bioText"></p>
-                    </div>
-                </figure>
-            </article>
-
-
-         <!-- Tweede Kaart -->
-
-            <article class="kaart kaart-2">
-                <figure>
-                    <div class="voorkant">
-                        <p>Voorkant van de kaart 2</p>
-                    </div>
-                    <div class="achterkant">
-                        <p>Achterkant van de kaart 2</p>
-                    </div>
-                </figure>
-            </article>
-
-            <article class="kaart kaart-3">
-                <figure>
-                    <div class="voorkant">
-                        <p>Voorkant van de kaart 3</p>
-                    </div>
-                    <div class="achterkant">
-                        <p>Achterkant van de kaart 3</p>
-                    </div>
-                </figure>
-            </article>
-
-            <article class="kaart kaart-4">
-                <figure>
-                    <div class="voorkant">
-                        <p>Voorkant van de kaart 4</p>
-                    </div>
-                    <div class="achterkant">
-                        <p>Achterkant van de kaart 4</p>
-                    </div>
-                </figure>
-            </article>
-
-
-            <article class="kaart kaart-5">
-                <figure>
-                    <div class="voorkant">
-                        <p>Voorkant van de kaart 5</p>
-                    </div>
-                    <div class="achterkant">
-                        <p>Achterkant van de kaart 5</p>
-                    </div>
-                </figure>
-            </article>
-        </section>
-    </main>
-    <footer>
-
-    </footer>
+    <section class="container">
+        <article class="kaart kaart-1">
+            <figure>
+                <figcaption class="voorkant">
+                 <p></p>
+                </figcaption>
+                <figcaption class="achterkant">
+                    <h1 id="mijnNaam"></h1> 
+                </figcaption>
+            </figure>
+        </article>
+        <article class="kaart kaart-2">
+            <figure>
+                <figcaption class="voorkant">
+                    <p>Voorkant van de kaart 2</p> 
+                </figcaption>
+                <figcaption class="achterkant">
+                    <p>Achterkant van de kaart 2</p> 
+                </figcaption>
+            </figure>
+        </article>
+        <article class="kaart kaart-3">
+            <figure>
+                <figcaption class="voorkant">
+                    <p>Voorkant van de kaart 3</p> 
+                </figcaption>
+                <figcaption class="achterkant">
+                    <p>Achterkant van de kaart 3</p> 
+                </figcaption>
+            </figure>
+        </article>
+        <article class="kaart kaart-4">
+            <figure>
+                <figcaption class="voorkant">
+                    <p>Voorkant van de kaart 4</p> 
+                </figcaption>
+                <figcaption class="achterkant">
+                    <p>Achterkant van de kaart 4</p> 
+                </figcaption>
+            </figure>
+        </article>
+        <article class="kaart kaart-4">
+            <figure>
+                <figcaption class="voorkant">
+                    <p>Voorkant van de kaart 5</p> 
+                </figcaption>
+                <figcaption class="achterkant">
+                    <p>Achterkant van de kaart 5</p> 
+                </figcaption>
+            </figure>
+        </article>
+    </section>
     <script src="./scripts/index.js"></script>
 </body>
-
 </html>
 ```
 </details> 
@@ -169,6 +142,7 @@ The front side of the card, labeled `<div class="voorkant">`,  displays an image
 ```CSS
 @import url('https://fonts.googleapis.com/css2?family=Radley:ital@0;1&family=Rubik+Mono+One&display=swap');
 
+
 body,
 html {
   height: 100%;
@@ -177,25 +151,23 @@ html {
   justify-content: center;
   align-items: center;
   text-align: center;
-  background: radial-gradient(#e66465, #9198e5);}
+}
 
-section {
+.container {
   display: flex;
   margin-right: 5em;
   justify-content: center;
   /* margin-right: 6em; */
 }
-
-section article {
+.container article {
   width: 250px;
   height: 400px;
-  perspective: 1200px;
+  perspective: 1000px;
   position: relative;
   margin-right: -30px;
   transition: 0.2s;
 }
-
-section article>figure {
+.container article>figure {
   width: 100%;
   height: 100%;
   position: absolute;
@@ -204,147 +176,96 @@ section article>figure {
   box-shadow: rgba(0, 0, 0, 0.165) 10px 10px 50px;
   border-radius: 20px;
 }
-
-section article .voorkant,
-section article .achterkant {
+.container article .voorkant,
+.container article .achterkant {
   width: 100%;
   height: 100%;
   position: absolute;
   backface-visibility: hidden;
 }
-
-section article .voorkant {
-  background-color: #FBF4F4;
+.container article .voorkant {
+  background-color: #ccc;
   border-radius: 10px;
   transform: rotateY(0deg);
 }
-
-section article .achterkant {
-  background-color: white;
+.container article .achterkant {
+  background-color: #f00;
   transform: rotateY(180deg);
   border-radius: 10px;
 }
 
 
-section article.flipped>figure {
+.container article.flipped>figure {
   transform: rotateY(180deg);
 }
-
-
-section article .kaart-inhoud {
+.container article.flipped:hover>figure {
+  transform: rotateY(170deg);
+}
+.container article .kaart-inhoud {
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 
-section article.dimmed {
+.container article.dimmed {
   filter: brightness(0.9);
   transition: 0.2s;
 }
-
-section article:first-of-type {
+.container article:first-of-type {
   transform: rotate(-30deg);
   transition: 0.2s ease;
   top: 100px;
+  /* position: absolute;
+  z-index: 1; */
 }
 
-section article:nth-of-type(2) {
+.container article:nth-of-type(2) {
   transform: rotate(-15deg);
   transition: 0.2s ease;
   bottom: 0px;
-
 }
-
-section article:nth-of-type(3) {
+.container article:nth-of-type(3) {
   transform: rotate(-0deg);
   transition: 0.2s ease;
   bottom: 40px;
-
 }
-
-section article:nth-of-type(4) {
+.container article:nth-of-type(4) {
   transform: rotate(15deg);
   transition: 0.2s ease;
   bottom: 30px;
-
 }
-
-section article:nth-of-type(5) {
+.container article:nth-of-type(5) {
   transform: rotate(30deg);
   transition: 0.2s ease;
   top: 50px;
 }
+.container article:first-of-type:hover {
+  top: 50px;
+  transition: 0.2s ease;
+}
+.container article:nth-of-type(2):hover {
+  bottom: 50px;
+  transition: 0.2s ease;
+}
+.container article:nth-of-type(3):hover {
+  bottom: 80px;
+  transition: 0.2s ease;
+}
+.container article:nth-of-type(4):hover {
+  bottom: 90px;
+  transition: 0.2s ease;
+}
+.container article:nth-of-type(5):hover {
+  transition: 0.2s ease;
+  top: 0px;
+}
 
-
-section article.flipped {
+.container article.flipped {
   z-index: 2;
+  width: 350px; /* bijgewerkte breedte */
+  height: 600px; /* bijgewerkte hoogte */
   transform: rotate(0deg);
-  top: 1.3rem;
-}
-
-h2 {
-  position: absolute;
-  color: rgb(20, 20, 27);
-  text-align: left;
-  margin-left: 1rem;
-  z-index: 1;
-  background-color: #FBF4F4;
-  padding: 0.15rem;
-}
-
-
-.kaart-1 div:nth-of-type(2) .avatarIcon:first-of-type {
-  margin-top: 2.5rem;
-  width: 100px;
-}
-
-.kaart-1 div:nth-of-type(2) {
-  position: absolute;
-  width: 195px;
-  height: 340px;
-  left: 1.5rem;
-  margin-top: 2rem;
-  background-color: transparent;
-  border: solid #B0834D 2px;
-  background-color: #FBF4F4;
-  top: 0;
-
-}
-
-
-.kaart-1 img:nth-of-type(2){
-  transform: rotate(180deg);
-  width: 100px;
-}
-
-.kaart-1 .achterkant img {
-  width: 5rem;
-  margin: 1.5rem 0 0 0;
-}
-
-.firstName {
-  font-size: 2rem;
-  text-transform: uppercase;
-  font-family: 'Radley', serif;
-  width: 100%;
-  background-color: #9F0000;
-  padding: 0.5rem 0;
-  margin: 1rem 0;
-  color: white;
-  letter-spacing: 0.5rem;
-}
-
-.title {
-  font-family: 'Rubik Mono One', monospace;
-  font-size: 1.3rem;
-  width: 50%;
-  line-height: 1.2rem;
-  margin: 0 auto;
-}
-
-.bioText {
-  color: black;
 }
 ```
 
@@ -359,71 +280,83 @@ It begins by styling the body and HTML elements to occupy the entire viewport wi
 <details> 
 
 ```Javascript
-const container = document.querySelector('.container')
-const titleCard = document.querySelector('.title')
-const firstnameElement = document.querySelector('.firstName'); 
-const age = document.querySelector('.ageNumber')
-const bioTextEl = document.querySelector('.bioText')
-const githubJsonUrl = 'https://raw.githubusercontent.com/AliAhmed205/web-app-from-scratch-2324/main/docs/scripts/about.json'
-let isKaartFlipped = false
+const container = document.querySelector('.container');
+const naamElement = document.getElementById('mijnNaam');
+const githubJsonUrl = 'https://raw.githubusercontent.com/AliAhmed205/web-app-from-scratch-2324/main/docs/scripts/about.json';
+let isKaartFlipped = false;
 
 async function haalJSONop() {
     try {
-        const reactie = await fetch(githubJsonUrl)
-        const data = await reactie.json()
-        titleCard.textContent = data['kaart-1'].title
-        firstnameElement.textContent = data['kaart-1'].firstname
-        age.textContent = data['kaart-1'].age
-        bioTextEl.textContent = data['kaart-1'].bio
-        const avatarImgs = document.querySelectorAll('.avatarIcon')
-        avatarImgs.forEach(img => {
-            img.src = data['kaart-1'].avatar
-            img.alt = "Pharaoh Avatar"
-        })
-        console.log(data)
+        const reactie = await fetch(githubJsonUrl);
+        const data = await reactie.json();
+        naamElement.textContent = data['kaart-1'].name;
     } catch (error) {
-        console.error('Er is een fout opgetreden bij het ophalen en verwerken van de JSON:', error)
+        console.error('Er is een fout opgetreden bij het ophalen en verwerken van de JSON:', error);
     }
 }
 
-
-haalJSONop()
+haalJSONop();
 
 container.addEventListener('click', function(event) {
-    const clickedCard = event.target.closest('article')
-    const flippedCard = document.querySelector('.container article.flipped')
+    const clickedCard = event.target.closest('article');
+    const flippedCard = document.querySelector('.container article.flipped');
 
     if (flippedCard && clickedCard !== flippedCard) {
-        flippedCard.classList.remove('flipped')
-        isKaartFlipped = false
+        flippedCard.classList.remove('flipped');
+        isKaartFlipped = false;
     }
 
     if (clickedCard && !clickedCard.classList.contains('flipped')) {
-        clickedCard.classList.toggle('flipped')
-        isKaartFlipped = true
+        clickedCard.classList.toggle('flipped');
+        isKaartFlipped = true;
     }
-})
+});
 
 document.addEventListener('click', function(event) {
     if (isKaartFlipped) {
-        const clickedElement = event.target
-        const clickedCard = clickedElement.closest('.container article')
+        const clickedElement = event.target;
+        const clickedCard = clickedElement.closest('.container article');
 
         if (!clickedCard || !clickedElement.closest('.container')) {
-            const flippedCard = document.querySelector('.container article.flipped')
-            flippedCard.classList.remove('flipped')
-            isKaartFlipped = false
+            const flippedCard = document.querySelector('.container article.flipped');
+            flippedCard.classList.remove('flipped');
+            isKaartFlipped = false;
         }
     }
-})
+});
+
+// container.addEventListener('mouseover', function(event) {
+//     if (!isKaartFlipped) {
+//         const kaart = event.target.closest('article');
+//         const kaarten = document.querySelectorAll('.container article');
+
+//         if (kaart) {
+//             kaart.classList.add('hovered');
+//             kaarten.forEach(function(item) {
+//                 if (item !== kaart) {
+//                     item.classList.add('dimmed');
+//                 }
+//             });
+//         }
+//     }
+// });
+
+container.addEventListener('mouseout', function(event) {
+    if (!isKaartFlipped) {
+        const kaart = event.target.closest('article');
+        const kaarten = document.querySelectorAll('.container article');
+        if (kaart) {
+            kaart.classList.remove('hovered');
+            kaarten.forEach(function(item) {
+                item.classList.remove('dimmed');
+            });
+        }
+    }
+});
 ```
 </details> 
 
-<p>An asynchronous function, haalJSONop(), fetches JSON data from a specified URL and populates the selected elements with relevant information retrieved from the JSON object.
-
-Event listeners are utilized to detect user interactions. The container listens for clicks, enabling the flipping of individual cards when clicked. When a card is flipped, its state is tracked using a boolean variable (isKaartFlipped). If another card is clicked while one is already flipped, the previously flipped card is reverted to its original state.
-
-A global click event listener is implemented to detect clicks outside of the container area while a card is flipped. This functionality ensures that clicking elsewhere on the page closes the flipped card, maintaining a consistent user experience.</p>
+<p>In my JavaScript code, I've defined a container element and fetched some JSON data from a specified URL using an asynchronous function. I've set up event listeners to handle clicks and mouse movements on certain elements within the container. When a click event occurs, I toggle the 'flipped' class on the clicked card element, ensuring only one card is flipped at a time. Additionally, I've implemented functionality to flip cards back when clicking outside the container. For mouseover and mouseout events, I add or remove classes to dim or highlight other cards within the container, respectively. Overall, my code enables interactive card flipping and styling based on user actions within the specified container.</p>
 
 ## 🃏 The Pros and Cons 🃏 
 <p>While the HTML structure sets a good foundation for showing content with cards, it has some downsides. These include possible complexity, issues with accessibility, performance challenges, browser compatibility limits, responsiveness problems, and difficulties with maintenance. It's important to handle these issues well to make sure users have a smooth experience and to make managing the project easier.
@@ -432,16 +365,14 @@ The JavaScript code has a few issues that could make it harder to work with and 
 
 The CSS effectively styles the webpage and adds visual appeal, it also presents certain challenges. These may include complexities in managing the styling. Giving both the HTML and Body a background-color was quite a rookie mistake considering that it creates a border between the backgrounds. Addressing these challenges is essential to ensure a cohesive and accessible design while optimizing performance and compatibility across different platforms.</p>
 
-### After reviewing my code at one my teacher's, one of them said the following:
+### After examining my code during a session with one of my teachers, one of them offered the following feedback:
 
-<pre><code>"So far so good, but I should work on my CSS and order it. It's kinda all over the place. As for JS, try using separate functions.</code></pre>
+<pre><code>"So far so good, but you should work on your CSS and JS. It's kinda all over the place. As for JS, try using separate functions.</code></pre>
 
 ## 🃏 Updating my codes 🃏
 
 ### Taking my teacher's feedback in consideration, I decided to bring changes to my three files. If you're curious what the changes exactly were, you can review a comparison below.
 
-
-<img src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/4b0a0bf2-8387-443f-96dd-a4ec926479bb" alt="">
 
 
 
