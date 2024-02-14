@@ -438,7 +438,7 @@ The CSS effectively styles the webpage and adds visual appeal, it also presents 
 
 ## 🃏 Updating my codes 🃏
 
-### Taking my teacher's feedback in consideration, I decided to bring changes to my three files.
+### Taking my teacher's feedback in consideration, I decided to bring changes to my three files. If you're curious what the changes exactly were, you can review a comparison below.
 
 
 <img src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/4b0a0bf2-8387-443f-96dd-a4ec926479bb" alt="">
