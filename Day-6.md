@@ -1,4 +1,5 @@
-<img width="60%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/55eb501c-614c-428d-8878-59e5d579e825" alt="">
+<img width="30%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/55eb501c-614c-428d-8878-59e5d579e825" alt="">
+
 ## HTML 
 
 ### Header Changes
