@@ -13,10 +13,12 @@
 
 ### Day 5
 * [Enhancing-SVGs, Polishing CSS and JavaScript)](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Enhancing-SVGs,--Polishing-CSS-and-JavaScript)
+
 ### Day 6
-*
+* [WIP](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Day-6)
+
 ### Day 7
-* 
+* [WIP]()
 
 ### Day 8
 
