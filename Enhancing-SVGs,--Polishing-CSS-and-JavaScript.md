@@ -323,6 +323,15 @@ By using descriptive class names (flip) and a straightforward event handling app
 <img width="10%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/5c78267d-bbc2-4d39-a46b-60a508a99dca" alt="">
 </p>
 
+### SVG sources
+<a href="https://upload.wikimedia.org/wikipedia/commons/3/3b/Javascript_Logo.png">JS Icon</a>
+<a href="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/html-icon.png">HTML Icon</a>
+<a href="https://cdn-icons-png.freepik.com/512/5968/5968242.png?ga=GA1.1.1732945427.1696325972&">CSS Icon</a>
+<a href="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg">Photoshop Icon</a>
+<a href="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg">Illustrator Icon</a>
+<a href="https://cdn.sanity.io/images/599r6htc/localized/46a76c802176eb17b04e12108de7e7e0f3736dc6-1024x1024.png?w=804&q=75&fit=max&auto=format&dpr=2">Figma Icon</a>
+
+
 ## JavaScript (Again) 
 
 ### Later down the road I changed the bioElement 
