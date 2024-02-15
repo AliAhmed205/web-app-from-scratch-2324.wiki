@@ -39,7 +39,18 @@
 At the bottom of the new HTML, I added a copyright notice with your name, academic program, and the years 2023-2024. This wasn't there before. 
 <p><img width="1492" alt="Scherm­afbeelding 2024-02-15 om 08 02 09" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/a168e519-68e9-451b-a9bc-ac0aefe78e64"></p>
 
-### Overall Structural Changes
-The basic structure of the HTML is similar to before, with headings, paragraphs, and images.
-But now, I used more specific tags like header, main, footer, section, and article to make everything easier to understand.
-I also organized the classes and content within each card to be clearer and more consistent.
+## JS
+
+### Flipping Articles
+Now, when you click on an article, it flips. If it's already flipped, clicking again will unflip it. Also, the first paragraph on the back of the card becomes active or inactive accordingly.
+Before, clicking on an article just flipped it without any extra features.
+
+### Fetching Data
+The new JavaScript fetches data from a JSON file using the fetchData() function.
+Then, it updates each card's content based on the data fetched from the JSON file using the updateCardData() function.
+This helps keep the card information up-to-date and dynamic.
+Previously, there was similar functionality to fetch data, but it was less structured and didn't use modern JavaScript features like async/await.
+
+### Fetching Random Facts
+There's a function fetchRandomFacts() that fetches random facts using an external API. These facts are then displayed in the HTML.
+This feature wasn't present in the old JavaScript. 
