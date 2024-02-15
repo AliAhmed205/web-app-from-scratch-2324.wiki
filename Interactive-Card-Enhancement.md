@@ -401,6 +401,28 @@ The JavaScript (JS) code undergoes significant improvements aimed at enhancing f
 
 ### Fetching and Displaying JSON Data
 
+```js
+sync function haalJSONop() {
+    try {
+        const reactie = await fetch(githubJsonUrl)
+        const data = await reactie.json()
+        titleCard.textContent = data['kaart-1'].title
+        firstnameElement.textContent = data['kaart-1'].firstname
+        age.textContent = data['kaart-1'].age
+        bioTextEl.textContent = data['kaart-1'].bio[1]
+        const avatarImgs = document.querySelectorAll('.avatarIcon')
+        avatarImgs.forEach((img, index) => {
+            img.id = index
+            img.src = data['kaart-1'].avatar
+            img.alt = "Pharaoh Avatar"
+        })
+        console.log(data)
+    } catch (error) {
+        console.error('Er is een fout opgetreden bij het ophalen en verwerken van de JSON:', error)
+    }
+}
+```
+
 In both the old and new versions of the script, there's an asynchronous function `haalJSONop()` responsible for fetching JSON data from a specified URL and populating the webpage with the retrieved information. The code utilizes the `fetch()` API to make a GET request to the provided `githubJsonUrl`. Upon receiving a response, the data is parsed using `json()` method, and then specific elements on the webpage are updated with the retrieved information.
 
 In the old version, elements like `fullNameElement`, `firstnameElement`, and `age` are targeted for populating with the corresponding data fields from the JSON response. In contrast, in the new version, `titleCard`, `firstnameElement`, and `age` are used. This renaming suggests a more coherent naming convention, potentially making the code easier to understand and maintain.
@@ -410,6 +432,23 @@ In the old version, elements like `fullNameElement`, `firstnameElement`, and `ag
 Both versions of the script handle card interaction functionalities such as flipping cards on click, removing flip when clicking outside the container, and adding hover effects to cards. The `container` element is selected, and event listeners are attached to it to capture user interactions.
 
 The new version introduces a boolean variable `isKaartFlipped`, which tracks whether a card is currently flipped. This variable enhances code readability and simplifies logic when handling card flip actions.
+
+```js
+container.addEventListener('click', function(event) {
+    const clickedCard = event.target.closest('article')
+    const flippedCard = document.querySelector('.container article.flipped')
+    
+    if (flippedCard && clickedCard !== flippedCard) {
+        flippedCard.classList.remove('flipped')
+        isKaartFlipped = false
+    }
+
+    if (clickedCard && !clickedCard.classList.contains('flipped')) {
+        clickedCard.classList.toggle('flipped')
+        isKaartFlipped = true
+    }
+})
+```
 
 ### Improved Event Handling
 
