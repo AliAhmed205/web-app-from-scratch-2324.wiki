@@ -1,6 +1,8 @@
 <img width="25%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/11ca0062-3af4-4438-bab3-11eb55fca024" alt=""> 
 
 ## HTML 
+<img width="50%" alt="Scherm­afbeelding 2024-02-15 om 07 33 37" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/d5b0389a-f15b-4e9a-9924-1c0b6833d321">
+
 <p>
 In the updated HTML, I've made some important changes to make the code easier to understand and manage.</p>
 
@@ -288,7 +290,33 @@ body {
 
 Initially, the logic for flipping cards felt convoluted and hard to follow. To address this, I simplified the process by directly toggling the 'flip' class on each card. This straightforward approach ensures that only one card flips at a time, making the behavior clearer and easier to grasp.
 
+<img width="50%" alt="Scherm­afbeelding 2024-02-15 om 07 38 05" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/5133019c-f9fe-41c7-96fb-0f051e1d77c9">
+
+
 ### Clearer Event Handling
+
+```JS
+document.querySelectorAll('articl').forEach(item => {
+    item.addEventListener('click', () => {
+      if (item.classList.contains('flip')) {
+        // Remove 'flip' class from clicked button
+        item.classList.remove('flip');
+        // Remove 'active' class from the first paragraph inside '.back'
+        item.querySelector('.back p:first-of-type').classList.remove('active');
+      } else {
+        // Remove 'flip' class from all buttons
+        document.querySelectorAll('button').forEach(card => {
+          card.classList.remove('flip');
+          card.querySelector('.back p:first-of-type').classList.remove('active');
+        });
+        // Add 'flip' class to clicked button
+        item.classList.add('flip');
+        // Add 'active' class to the first paragraph inside '.back'
+        item.querySelector('.back p:first-of-type').classList.add('active');
+      }
+    });
+  });
+```
 
 Rather than scattering event listeners throughout the code, I put them into a single listener attached to all articles. Now, clicking any card triggers the flipping action, which makes the code more organized and easier to manage. This centralized approach enhances readability and simplifies tracking interactions.
 
