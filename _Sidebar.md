@@ -22,10 +22,10 @@
 
 ### Day 8
 
-* Changing .JSON attributes 
+* [Changing .JSON attributes]
 
 ### Day 9 
 * [Active state](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Focus-State)
 
 ### Day 10 
-* [Rewriting + finishing touches!]()
+* [Mobile Issues](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Mobile-issues)
