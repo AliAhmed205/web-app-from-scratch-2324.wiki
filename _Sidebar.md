@@ -25,7 +25,7 @@
 * Changing .JSON attributes 
 
 ### Day 9 
-* Active state
+* [Active state](https://github.com/AliAhmed205/web-app-from-scratch-2324/wiki/Focus-State)
 
 ### Day 10 
 * [Rewriting + finishing touches!]()
