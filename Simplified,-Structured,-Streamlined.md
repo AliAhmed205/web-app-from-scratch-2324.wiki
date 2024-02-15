@@ -1,10 +1,10 @@
 <img width="25%" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/11ca0062-3af4-4438-bab3-11eb55fca024" alt=""> 
 
 ## HTML 
-<img width="50%" alt="Scherm­afbeelding 2024-02-15 om 07 33 37" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/d5b0389a-f15b-4e9a-9924-1c0b6833d321">
+<p><img width="50%"  src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/4fda21db-76ac-41fb-aae2-ba0657b319fc"
+alt="Scherm­afbeelding 2024-02-15 om 09 09 10"</p>
 
-<p>
-In the updated HTML, I've made some important changes to make the code easier to understand and manage.</p>
+<p>In the updated HTML, I've made some important changes to make the code easier to understand and manage.</p>
 
 ### Better Structure
 <p>The new layout uses elements like main, section, and article to organize the content more clearly. This helps developers quickly grasp how the document is structured.</p>
@@ -290,7 +290,7 @@ body {
 
 Initially, the logic for flipping cards felt convoluted and hard to follow. To address this, I simplified the process by directly toggling the 'flip' class on each card. This straightforward approach ensures that only one card flips at a time, making the behavior clearer and easier to grasp.
 
-<img width="50%" alt="Scherm­afbeelding 2024-02-15 om 07 38 05" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/5133019c-f9fe-41c7-96fb-0f051e1d77c9">
+<p><img width="50%" alt="Scherm­afbeelding 2024-02-15 om 09 09 25" src="https://github.com/AliAhmed205/web-app-from-scratch-2324/assets/118130116/b1f997da-d765-420f-a109-75c4d9c6bfe8"></p>
 
 
 ### Clearer Event Handling
